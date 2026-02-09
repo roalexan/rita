@@ -1,0 +1,202 @@
+[
+  {
+    "id": "PROD-001",
+    "name": "Classic Aviator Sunglasses",
+    "sku": "SUN-AVI-001",
+    "description": "Timeless aviator sunglasses with metal frame and UV protection",
+    "category": "Eyewear",
+    "brand": "StyleVision",
+    "price": 129.99,
+    "currency": "USD",
+    "availability": "In Stock",
+    "inventory_count": 45,
+    "attributes": {
+      "color": "Gold/Black",
+      "material": "Metal",
+      "size": "Medium",
+      "lens_type": "Polarized"
+    },
+    "image_url": "https://placeholder.com/aviator-sunglasses.jpg",
+    "tags": ["sunglasses", "aviator", "classic", "metal", "gold"]
+  },
+  {
+    "id": "PROD-002",
+    "name": "Modern Round Glasses",
+    "sku": "GLS-RND-002",
+    "description": "Contemporary round eyeglasses with acetate frame",
+    "category": "Eyewear",
+    "brand": "VisionPro",
+    "price": 89.99,
+    "currency": "USD",
+    "availability": "In Stock",
+    "inventory_count": 28,
+    "attributes": {
+      "color": "Tortoise",
+      "material": "Acetate",
+      "size": "Small",
+      "lens_type": "Prescription"
+    },
+    "image_url": "https://placeholder.com/round-glasses.jpg",
+    "tags": ["glasses", "round", "prescription", "acetate", "tortoise"]
+  },
+  {
+    "id": "PROD-003",
+    "name": "Sport Wrap Sunglasses",
+    "sku": "SUN-SPT-003",
+    "description": "Performance sunglasses with wraparound design for active lifestyle",
+    "category": "Eyewear",
+    "brand": "ActiveVision",
+    "price": 149.99,
+    "currency": "USD",
+    "availability": "In Stock",
+    "inventory_count": 62,
+    "attributes": {
+      "color": "Black/Red",
+      "material": "Polycarbonate",
+      "size": "Large",
+      "lens_type": "Mirrored"
+    },
+    "image_url": "https://placeholder.com/sport-sunglasses.jpg",
+    "tags": ["sunglasses", "sport", "wraparound", "active", "mirrored"]
+  },
+  {
+    "id": "PROD-004",
+    "name": "Cat Eye Fashion Glasses",
+    "sku": "GLS-CAT-004",
+    "description": "Retro-inspired cat eye frames with modern flair",
+    "category": "Eyewear",
+    "brand": "ChicOptics",
+    "price": 99.99,
+    "currency": "USD",
+    "availability": "In Stock",
+    "inventory_count": 18,
+    "attributes": {
+      "color": "Pink",
+      "material": "Acetate",
+      "size": "Medium",
+      "lens_type": "Blue Light Blocking"
+    },
+    "image_url": "https://placeholder.com/cat-eye-glasses.jpg",
+    "tags": ["glasses", "cat eye", "retro", "fashion", "pink"]
+  },
+  {
+    "id": "PROD-005",
+    "name": "Minimalist Titanium Frames",
+    "sku": "GLS-MIN-005",
+    "description": "Ultra-lightweight titanium frames with rimless design",
+    "category": "Eyewear",
+    "brand": "PureVision",
+    "price": 179.99,
+    "currency": "USD",
+    "availability": "Low Stock",
+    "inventory_count": 7,
+    "attributes": {
+      "color": "Silver",
+      "material": "Titanium",
+      "size": "Medium",
+      "lens_type": "Prescription"
+    },
+    "image_url": "https://placeholder.com/titanium-glasses.jpg",
+    "tags": ["glasses", "minimalist", "titanium", "lightweight", "rimless"]
+  },
+  {
+    "id": "PROD-006",
+    "name": "Classic Wayfarer Sunglasses",
+    "sku": "SUN-WAY-006",
+    "description": "Iconic wayfarer style sunglasses with modern updates",
+    "category": "Eyewear",
+    "brand": "StyleVision",
+    "price": 119.99,
+    "currency": "USD",
+    "availability": "In Stock",
+    "inventory_count": 52,
+    "attributes": {
+      "color": "Black",
+      "material": "Acetate",
+      "size": "Large",
+      "lens_type": "Polarized"
+    },
+    "image_url": "https://placeholder.com/wayfarer-sunglasses.jpg",
+    "tags": ["sunglasses", "wayfarer", "classic", "black", "polarized"]
+  },
+  {
+    "id": "PROD-007",
+    "name": "Blue Light Blocking Glasses",
+    "sku": "GLS-BLU-007",
+    "description": "Computer glasses with advanced blue light filtering technology",
+    "category": "Eyewear",
+    "brand": "TechOptics",
+    "price": 79.99,
+    "currency": "USD",
+    "availability": "In Stock",
+    "inventory_count": 95,
+    "attributes": {
+      "color": "Clear/Black",
+      "material": "TR90",
+      "size": "Medium",
+      "lens_type": "Blue Light Blocking"
+    },
+    "image_url": "https://placeholder.com/blue-light-glasses.jpg",
+    "tags": ["glasses", "blue light", "computer", "technology", "clear"]
+  },
+  {
+    "id": "PROD-008",
+    "name": "Oversized Fashion Sunglasses",
+    "sku": "SUN-OVR-008",
+    "description": "Bold oversized sunglasses for maximum style impact",
+    "category": "Eyewear",
+    "brand": "GlamourVision",
+    "price": 139.99,
+    "currency": "USD",
+    "availability": "In Stock",
+    "inventory_count": 31,
+    "attributes": {
+      "color": "Brown Gradient",
+      "material": "Acetate",
+      "size": "Extra Large",
+      "lens_type": "UV400"
+    },
+    "image_url": "https://placeholder.com/oversized-sunglasses.jpg",
+    "tags": ["sunglasses", "oversized", "fashion", "glamour", "gradient"]
+  },
+  {
+    "id": "PROD-009",
+    "name": "Reading Glasses Pack",
+    "sku": "GLS-RD-009",
+    "description": "Set of 3 stylish reading glasses in different strengths",
+    "category": "Eyewear",
+    "brand": "ReadWell",
+    "price": 49.99,
+    "currency": "USD",
+    "availability": "In Stock",
+    "inventory_count": 78,
+    "attributes": {
+      "color": "Assorted",
+      "material": "Plastic",
+      "size": "One Size",
+      "lens_type": "Reading (+1.0 to +3.0)"
+    },
+    "image_url": "https://placeholder.com/reading-glasses.jpg",
+    "tags": ["glasses", "reading", "value pack", "assorted", "affordable"]
+  },
+  {
+    "id": "PROD-010",
+    "name": "Photochromic Transition Glasses",
+    "sku": "GLS-PHO-010",
+    "description": "Adaptive lenses that darken in sunlight automatically",
+    "category": "Eyewear",
+    "brand": "SmartOptics",
+    "price": 199.99,
+    "currency": "USD",
+    "availability": "In Stock",
+    "inventory_count": 23,
+    "attributes": {
+      "color": "Gunmetal",
+      "material": "Stainless Steel",
+      "size": "Medium",
+      "lens_type": "Photochromic"
+    },
+    "image_url": "https://placeholder.com/photochromic-glasses.jpg",
+    "tags": ["glasses", "photochromic", "transition", "adaptive", "smart"]
+  }
+]
